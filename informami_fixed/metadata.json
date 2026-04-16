@@ -1,0 +1,5 @@
+{
+  "name": "Informami",
+  "description": "Un giornale digitale moderno e personale per leggere, organizzare e salvare le notizie quotidiane.",
+  "requestFramePermissions": ["geolocation"]
+}
